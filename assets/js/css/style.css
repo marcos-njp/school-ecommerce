@@ -1,0 +1,113 @@
+/* IMPORTS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+:root {
+    --primary: #0f172a;      /* Deep Navy/Black */
+    --accent: #6366f1;       /* Modern Indigo */
+    --bg-light: #f8fafc;     /* Very light gray background */
+    --text-muted: #64748b;
+    --radius: 12px;          /* Soft rounded corners */
+    --shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--primary);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Minimal Navbar */
+.navbar {
+    background: #ffffff !important;
+    box-shadow: var(--shadow);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: var(--primary) !important;
+}
+
+/* Product Cards */
+.card {
+    border: none;
+    border-radius: var(--radius);
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card-img-wrapper {
+    height: 180px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 3rem;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent);
+}
+
+.btn-outline-minimal {
+    border: 1px solid #e2e8f0;
+    color: var(--primary);
+    border-radius: 8px;
+}
+
+.btn-outline-minimal:hover {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: #fff;
+}
+
+.card-text-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Limits to exactly 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 2.6em; /* Ensures consistent height even if text is short */
+}
+
+.btn-dark {
+    transition: all 0.2s;
+}
+
+/* Side Drawer Polish */
+.offcanvas {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Subtle animation for adding items */
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hover effect for Remove X */
+.hover-danger:hover {
+    color: #dc3545 !important; /* Bootstrap Red */
+    opacity: 1 !important;
+}
