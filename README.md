@@ -11,7 +11,7 @@ Breaking down ShopSimply into major business processes:
 4. **Order History & Tracking** - View past orders, order status tracking
 5. **User Management** - Authentication, authorization, user profiles
 6. **Inventory Management** - Product stock tracking, availability checking
-7. **Analytics & Reporting** - Sales trends, product views, best sellers
+
 
 ---
 
@@ -73,17 +73,6 @@ Based on SOA characteristics (interface contract, interoperability, discoverabil
   - `register(user_data)`
   - `validateToken(token)`
   - `logout(token)`
-
-### 7. Analytics Service
-- **Interface Contract**: REST API for business intelligence
-- **Interoperability**: Returns aggregated data for dashboards
-- **Discoverability**: Future `/api/analytics.php`
-- **Operations**:
-  - `getSalesTrends(date_range)`
-  - `getBestSellers(limit)`
-  - `getProductViews(product_id)`
-
----
 
 ## Task 3 – Apply the 7 Steps of SOA Approach
 
@@ -347,16 +336,16 @@ Based on SOA characteristics (interface contract, interoperability, discoverabil
         │                                │
         │         ┌──────────────────────┘
         │         │
-┌───────▼─────────▼──────┐    ┌──────────────────┐
-│ User Authentication    │    │ Analytics        │
-│ Service                │    │ Service          │
-│                        │    │                  │
-│ • login                │    │ • getSalesTrends │
-│ • register             │    │ • getBestSellers │
-│ • validateToken        │    │ • getReports     │
-└───────┬────────────────┘    └────────┬─────────┘
-        │                              │
-        └──────────────┬───────────────┘
+┌───────▼─────────▼──────┐  
+│ User Authentication    │    
+│ Service                │    
+│                        │    
+│ • login                │    
+│ • register             │    
+│ • validateToken        │  
+└───────┬────────────────┘  
+        │                              
+        └──────────────┬
                        │
         ╔══════════════▼══════════════════════╗
         ║      DATA ACCESS LAYER              ║
@@ -409,7 +398,6 @@ LEGEND:
   - Payment gateways (Stripe, PayPal, PayMaya)
   - Shipping providers (LBC, J&T, Lalamove)
   - Accounting software (QuickBooks, Xero)
-  - Marketing platforms (Mailchimp, Google Analytics)
 - **Business Impact**: Faster time-to-market for new features and partnerships
 
 ---
